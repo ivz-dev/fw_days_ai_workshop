@@ -1,0 +1,11 @@
+# Second Brain Workshop
+- [[Identity/Profile]] — профіль
+- [[Identity/Principles]] — принципи (потребують валідації)
+- [[Areas/Fitness/Index]] — спорт та харчування
+- [[Areas/Engineering/Index]] — CTO / інженерія
+- [[Areas/Hobbies/Index]] — хобі
+- [[Areas/Assets/Index]] — активи
+- [[Projects/Index]] — активні проєкти
+- [[Knowledge/Index]] — джерела знань
+- [[Decisions/Index]] — журнал рішень
+- [[Inbox/Index]] — нові дані

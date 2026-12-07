@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.mcp.json
+.claude/settings.local.json
+.obsidian/workspace*
+Reports/
+Inbox/*
+!Inbox/Index.md
+!Inbox/Workshop Demo.md
